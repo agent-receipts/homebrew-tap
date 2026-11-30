@@ -5,13 +5,13 @@
 class Obsigna < Formula
   desc "Obsigna — Agent Receipts CLI, signing daemon, and verify tooling"
   homepage "https://github.com/agent-receipts/obsigna/tree/main/daemon"
-  version "0.31.0"
+  version "0.32.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/agent-receipts/obsigna/releases/download/obsigna%2Fv0.31.0/obsigna_0.31.0_darwin_amd64.tar.gz"
-      sha256 "251fad17cad26e337d1a2eda78e2499ba678eba52eb68343c2feb064dc34ebef"
+      url "https://github.com/agent-receipts/obsigna/releases/download/obsigna%2Fv0.32.0/obsigna_0.32.0_darwin_amd64.tar.gz"
+      sha256 "a36ea5ea3341902097da16e273d894a6353cce874d80533937a3c78add671a39"
 
       define_method(:install) do
         bin.install "obsigna-daemon"
@@ -26,8 +26,8 @@ class Obsigna < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/agent-receipts/obsigna/releases/download/obsigna%2Fv0.31.0/obsigna_0.31.0_darwin_arm64.tar.gz"
-      sha256 "21c83230d5c6c988cbeb40cc791d8c60448e28a97eb3b37d367553a3cd08643d"
+      url "https://github.com/agent-receipts/obsigna/releases/download/obsigna%2Fv0.32.0/obsigna_0.32.0_darwin_arm64.tar.gz"
+      sha256 "6cb4f98b1a4912aac5037f3c649fa3c1492580b3fcd36a0347a9286f5042476d"
 
       define_method(:install) do
         bin.install "obsigna-daemon"
@@ -45,8 +45,8 @@ class Obsigna < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/agent-receipts/obsigna/releases/download/obsigna%2Fv0.31.0/obsigna_0.31.0_linux_amd64.tar.gz"
-      sha256 "e7ca4bc0d7eac4c47f708a163716fe4231766084c1c1d7345c9bd3dff4fe46e9"
+      url "https://github.com/agent-receipts/obsigna/releases/download/obsigna%2Fv0.32.0/obsigna_0.32.0_linux_amd64.tar.gz"
+      sha256 "6336faadadcc5225d4e5c31acc32ffb8213001b7fc36ab899aba8a8aa3076f92"
       define_method(:install) do
         bin.install "obsigna-daemon"
         bin.install "obsigna"
@@ -60,8 +60,8 @@ class Obsigna < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/agent-receipts/obsigna/releases/download/obsigna%2Fv0.31.0/obsigna_0.31.0_linux_arm64.tar.gz"
-      sha256 "d23acab18b46cd612db6a0c4078cb26e8f0cca1bfbaa118644d1f4f9d2a97454"
+      url "https://github.com/agent-receipts/obsigna/releases/download/obsigna%2Fv0.32.0/obsigna_0.32.0_linux_arm64.tar.gz"
+      sha256 "4256d0ce0edc50488804996a6bbef152481448b1fcc7fc9910a02d0038475be8"
       define_method(:install) do
         bin.install "obsigna-daemon"
         bin.install "obsigna"
